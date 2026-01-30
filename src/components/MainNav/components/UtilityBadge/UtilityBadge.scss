@@ -1,0 +1,29 @@
+.utility-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-family: Inter, sans-serif;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    color: #ffffff;
+}
+
+.utility-badge__icon {
+    width: 32px;
+    height: 23px;
+    display: block;
+}
+
+.utility-badge__label {
+    font-weight: 400;
+}
+
+.utility-badge--jugueton {
+    color: #000000;
+}
+
+.utility-badge--jugueton .utility-badge__icon {
+    filter: invert(1);
+}

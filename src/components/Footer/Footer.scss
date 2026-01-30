@@ -1,0 +1,36 @@
+.site-footer {
+    background: #f8fafc;
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+    padding: 40px 0 24px;
+    color: #0f172a;
+}
+
+.site-footer__main {
+    background:#f6f6f6;
+    max-width: 1380px;
+    margin: 0 auto;
+    width: 100%;
+    padding: 0 16px;
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    column-gap: 2px;
+    row-gap: 0;
+    align-items: start;
+}
+
+.site-footer__main .footer-newsletter {
+    grid-column: 2;
+    padding-top: 0;
+}
+
+@media (max-width: 1024px) {
+    .site-footer__main {
+        grid-template-columns: 1fr;
+    }
+
+    .site-footer__main .footer-newsletter {
+        grid-column: auto;
+    }
+}

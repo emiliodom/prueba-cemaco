@@ -1,0 +1,64 @@
+.tabbed-nav {
+    display: flex;
+    align-items: center;
+    gap: 0;
+    overflow-x: auto;
+    padding-bottom: 0;
+}
+
+.tabbed-nav__item {
+    position: relative;
+    display: inline-flex;
+}
+
+.tabbed-nav__item::before {
+    content: '';
+    position: absolute;
+    right: -10px;
+    top: 6px;
+    width: 10px;
+    height: 33px;
+    box-shadow: 6px 0 12px rgba(15, 23, 42, 0.24);
+    pointer-events: none;
+}
+
+.tabbed-nav__item:last-child::before {
+    display: none;
+}
+
+.tabbed-nav__button.ui-button__control {
+    border-radius: 6px 6px 0 0;
+    border: none;
+    padding: 0;
+    height: 45px;
+    width: 133px;
+    box-shadow: none;
+    transition: none;
+}
+
+.tabbed-nav__button .ui-button__image {
+    width: auto;
+}
+
+.tabbed-nav__button--cemaco .ui-button__image {
+    height: 25px;
+}
+
+.tabbed-nav__button--jugueton .ui-button__image {
+    height: 35px;
+}
+
+.tabbed-nav__button--cemaco.ui-button__control {
+    background: #ffffff;
+    color: #101e8e;
+}
+
+.tabbed-nav__button--jugueton.ui-button__control {
+    background: #ffffff;
+    color: #0f172a;
+}
+
+.tabbed-nav__button--cemaco.tabbed-nav__button--active.ui-button__control {
+    background: #101e8e;
+    color: #ffffff;
+}

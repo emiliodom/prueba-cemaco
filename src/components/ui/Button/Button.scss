@@ -1,0 +1,130 @@
+.ui-button {
+    position: relative;
+    display: inline-flex;
+}
+
+.ui-button__control {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    border-radius: 999px;
+    border: 1px solid transparent;
+    background: #ffffff;
+    color: #0f172a;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+}
+
+.ui-button__control--sm {
+    padding: 6px 12px;
+    font-size: 0.8rem;
+}
+
+.ui-button__control--md {
+    padding: 8px 14px;
+    font-size: 0.875rem;
+}
+
+.ui-button__control:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.ui-button__control--text {
+    border-color: #e2e8f0;
+}
+
+.ui-button__control--icon {
+    width: 44px;
+    height: 44px;
+    justify-content: center;
+    background: #0f172a;
+    color: #ffffff;
+    border-color: transparent;
+}
+
+.ui-button__control--icon:hover {
+    background: #1e293b;
+}
+
+.ui-button__control--iconText {
+    border-color: #e2e8f0;
+    background: #ffffff;
+}
+
+.ui-button__control--iconText:hover {
+    border-color: #cbd5e1;
+}
+
+.ui-button__control--textChevron {
+    border-color: #e2e8f0;
+}
+
+.ui-button__control--textChevron:hover {
+    border-color: #cbd5e1;
+}
+
+.ui-button__image {
+    height: 20px;
+    width: 20px;
+    object-fit: contain;
+}
+
+.ui-button__icon {
+    display: inline-flex;
+    align-items: center;
+    font-size: 1rem;
+}
+
+.ui-button__label {
+    display: inline-flex;
+    align-items: center;
+}
+
+.ui-button__chevron {
+    color: #64748b;
+}
+
+.ui-button--menu .ui-button__menu {
+    position: absolute;
+    right: 0;
+    top: calc(100% + 8px);
+    min-width: 180px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding: 12px;
+    border-radius: 16px;
+    border: 1px solid #e2e8f0;
+    background: #ffffff;
+    box-shadow: 0 20px 40px rgba(15, 23, 42, 0.12);
+    opacity: 0;
+    pointer-events: none;
+    transform: translateY(4px);
+    transition: opacity 0.2s ease, transform 0.2s ease;
+    z-index: 10;
+    font-size: 0.875rem;
+    color: #64748b;
+}
+
+.ui-button--menu:hover .ui-button__menu,
+.ui-button--menu:focus-within .ui-button__menu {
+    opacity: 1;
+    pointer-events: auto;
+    transform: translateY(0);
+}
+
+.ui-button--menu-open .ui-button__menu {
+    opacity: 1;
+    pointer-events: auto;
+    transform: translateY(0);
+}
+
+.ui-button__menu-item {
+    color: #475569;
+}
+
+.ui-button__menu-item:hover {
+    color: #1e293b;
+}

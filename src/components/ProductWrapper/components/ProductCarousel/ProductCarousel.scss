@@ -1,0 +1,65 @@
+.product-wrapper__carousel {
+    position: relative;
+    overflow: hidden;
+}
+
+.product-wrapper__nav {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    border: none;
+    background: #ffffff;
+    color: #0f172a;
+    font-size: 24px;
+    line-height: 1;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 8px 20px rgba(15, 23, 42, 0.18);
+    cursor: pointer;
+}
+
+.product-wrapper__nav:disabled {
+    opacity: 0.4;
+    cursor: default;
+}
+
+.product-wrapper__nav--prev {
+    left: 0;
+}
+
+.product-wrapper__nav--next {
+    right: 0;
+}
+
+.embla {
+    overflow: hidden;
+}
+
+.embla__container {
+    display: flex;
+    gap: 16px;
+    padding: 0 16px;
+}
+
+.embla__slide {
+    flex: 0 0 244px;
+}
+
+@media (max-width: 900px) {
+    .product-wrapper__carousel {
+        width: 100%;
+    }
+
+    .product-wrapper__nav {
+        display: none;
+    }
+
+    .embla__container {
+        padding: 0;
+    }
+}
+

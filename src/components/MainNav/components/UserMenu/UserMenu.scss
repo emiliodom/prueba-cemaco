@@ -1,0 +1,38 @@
+.user-menu {
+    display: inline-flex;
+}
+
+.user-menu__control .ui-button__control--textChevron {
+    border: none;
+    background: transparent;
+    padding: 0;
+}
+
+.user-menu__control .ui-button__image {
+    width: 22px;
+    height: 22px;
+}
+
+.user-menu--cemaco .ui-button__control--textChevron {
+    color: #ffffff;
+}
+
+.user-menu--cemaco .ui-button__chevron {
+    color: #ffffff;
+}
+
+.user-menu--cemaco .ui-button__image {
+    filter: brightness(0) invert(1);
+}
+
+.user-menu--jugueton .ui-button__control--textChevron {
+    color: #0f172a;
+}
+
+.user-menu--jugueton .ui-button__image {
+    filter: invert(42%) sepia(78%) saturate(436%) hue-rotate(97deg) brightness(95%) contrast(92%);
+}
+
+.user-menu--jugueton .ui-button__chevron {
+    color: #64748b;
+}

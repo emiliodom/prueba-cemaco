@@ -1,0 +1,126 @@
+.footer-certifications {
+    border-radius: 16px;
+    padding-top: 16px;
+}
+
+.footer-certifications__grid {
+    display: grid;
+    grid-template-columns: 20% 50% 30%;
+    grid-template-areas: "image content seal";
+    gap: 16px;
+    align-items: start;
+}
+
+.footer-certifications__image {
+    grid-area: image;
+}
+
+.footer-certifications__content {
+    grid-area: content;
+}
+
+.footer-certifications__seal {
+    grid-area: seal;
+}
+
+.footer-certifications__image-asset {
+    width: 54px;
+    height: 92px;
+    display: block;
+    object-fit: contain;
+    margin-top:10px;
+}
+
+.footer-certifications__title {
+    font-size: 16px;
+    font-weight: 700;
+    margin: 0 0 8px;
+}
+
+.footer-certifications__description {
+    font-size: 14px;
+    margin: 0 0 12px;
+    color: #475569;
+}
+
+.footer-certifications__link {
+    border: none;
+    color: black;
+    text-decoration: underline;
+    font-weight: 600;
+    padding: 0;
+    cursor: pointer;
+}
+
+.footer-certifications__seal {
+    position: relative;
+}
+
+.footer-certifications__seal-button {
+    width: 100%;
+    border: none;
+    background-color: #f6f6f6;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: contain;
+    cursor: pointer;
+    min-height: 160px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 8px;
+}
+
+.footer-certifications__seal-count {
+    padding-top:20px;
+    font-size: 30px;
+    font-weight: 700;
+    color: #000000;
+}
+
+.footer-certifications__seal-stars {
+    display: inline-flex;
+    gap: 4px;
+    color: #ecc525;
+    font-size: 16px;
+    margin-top: -5px;
+}
+
+.footer-certifications__seal-text {
+    font-size: 16px;
+    font-weight:bold;
+    line-height:15px;
+    color: #000000;
+}
+
+.footer-certifications__popup {
+    position: absolute;
+    top: calc(100% + 8px);
+    left: 0;
+    background: #0f172a;
+    color: #ffffff;
+    padding: 10px 12px;
+    border-radius: 8px;
+    font-size: 12px;
+    width: 180px;
+    z-index: 2;
+}
+
+@media (max-width: 768px) {
+    .footer-certifications__grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        grid-template-areas:
+            "seal seal"
+            "image content";
+        align-items: center;
+    }
+
+    .footer-certifications__seal-button {
+        min-height: 140px;
+    }
+
+    .footer-certifications__seal-count {
+        font-size: 24px;
+    }
+}

@@ -1,0 +1,37 @@
+.brand-logo {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 1.125rem;
+    font-weight: 700;
+    color: #0f172a;
+}
+
+.brand-logo__mark {
+    color: #e11d48;
+}
+
+.brand-logo__image {
+    object-fit: contain;
+    display: block;
+}
+
+.brand-logo--cemaco .brand-logo__image {
+    width: 120px;
+    height: 60px;
+}
+
+.brand-logo--jugueton .brand-logo__image {
+    width: 120px;
+    height: 60px;
+}
+
+@media (min-width: 1024px) {
+    .brand-logo--cemaco .brand-logo__image {
+        width: 160px;
+    }
+
+    .brand-logo--jugueton .brand-logo__image {
+        width: 160px;
+    }
+}
